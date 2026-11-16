@@ -55,6 +55,13 @@ APPS = [
         "url": "https://index-comparer-dpyarihgplsrx2urehbgma.streamlit.app/",
         "placeholder": False,
     },
+    {
+        "name": "Cable-checker",
+        "name_ja": "展開図-ケーブル図 ケーブル番号比較",
+        "description": "展開接続図とケーブル図面のケーブル番号の整合性を確認",
+        "url": "https://cable-checker.streamlit.app/",  # 仮URL（デプロイ後に実URLへ差し替え）
+        "placeholder": True,
+    },
 ]
 
 st.title("電気設計ツール ポータル")
