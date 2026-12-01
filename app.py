@@ -5,6 +5,7 @@ st.set_page_config(
     layout="wide",
 )
 
+# 2列で左上から行ごとに並ぶ（左・右・左・右…）
 APPS = [
     {
         "name": "DXF-diff-manager",
@@ -18,6 +19,27 @@ APPS = [
         "name_ja": "図面管理台帳統合ツール",
         "description": "図面差分管理ツールが出力した図番管理台帳を統合",
         "url": "https://ledger-merger-alcc7pridc3w4thuyvxx2r.streamlit.app/",
+        "placeholder": False,
+    },
+    {
+        "name": "Index-comparer",
+        "name_ja": "出図目録･図面台帳比較ツール",
+        "description": "指番の出図目録と図面台帳の整合性を確認",
+        "url": "https://index-comparer-dpyarihgplsrx2urehbgma.streamlit.app/",
+        "placeholder": False,
+    },
+    {
+        "name": "Cable-checker",
+        "name_ja": "展開図-ケーブル図 ケーブル番号比較",
+        "description": "展開接続図とケーブル図面のケーブル番号の整合性を確認",
+        "url": "https://cable-checker-c8v5eaugrnrxlvp7brqktq.streamlit.app/",
+        "placeholder": False,
+    },
+    {
+        "name": "DXF-browser-viewer",
+        "name_ja": "DXFファイル表示ツール",
+        "description": "DXFファイルをブラウザーで表示",
+        "url": "https://dxf-browser-viewer-jjxbu9ywwbmnn9eajdxmhx.streamlit.app/",
         "placeholder": False,
     },
     {
@@ -46,20 +68,6 @@ APPS = [
         "name_ja": "部品表比較ツール",
         "description": "パーツリストの発注用と回路図面との整合性を確認",
         "url": "https://hostpl-comparer-jja7upksm4amgjvqd7nuhv.streamlit.app/",
-        "placeholder": False,
-    },
-    {
-        "name": "Index-comparer",
-        "name_ja": "出図目録･図面台帳比較ツール",
-        "description": "指番の出図目録と図面台帳の整合性を確認",
-        "url": "https://index-comparer-dpyarihgplsrx2urehbgma.streamlit.app/",
-        "placeholder": False,
-    },
-    {
-        "name": "Cable-checker",
-        "name_ja": "展開図-ケーブル図 ケーブル番号比較",
-        "description": "展開接続図とケーブル図面のケーブル番号の整合性を確認",
-        "url": "https://cable-checker-c8v5eaugrnrxlvp7brqktq.streamlit.app/",
         "placeholder": False,
     },
 ]
