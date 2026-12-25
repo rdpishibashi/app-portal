@@ -15,10 +15,11 @@ APPS = [
         "placeholder": False,
     },
     {
-        "name": "Ledger-merger",
-        "name_ja": "図面管理台帳統合ツール",
-        "description": "図面差分管理ツールが出力した図番管理台帳を統合",
-        "url": "https://ledger-merger-alcc7pridc3w4thuyvxx2r.streamlit.app/",
+        "name": "DesignDoc-register",
+        "name_ja": "設計データ登録ツール（Windowsアプリ）",
+        "description": "設計データや図面管理台帳などの検図・承認のための登録を実施",
+        "url": "designdoc-register://",  # Windows のインストーラーが登録する起動用リンク
+        "note": "DesignDoc-register-Setup.exe でインストールした Windows PC で起動できます。",
         "placeholder": False,
     },
     {
@@ -73,7 +74,7 @@ APPS = [
 ]
 
 st.title("電気設計ツール ポータル")
-st.caption("各アプリはそれぞれ独立したアプリとして動作します。カードの「起動」をクリックすると新しいタブで開きます。")
+st.caption("各アプリはそれぞれ独立したアプリとして動作します。カードの「起動」をクリックすると新しいタブで開きます（Windowsアプリは PC 上で起動します。ブラウザの確認が出たら許可してください）。")
 
 # st.divider()
 
@@ -93,4 +94,6 @@ for row in rows:
                 st.write(app["description"])
                 if app["placeholder"]:
                     st.caption("URLは仮のプレースホルダーです（デプロイ後に差し替え）")
+                if "note" in app:
+                    st.caption(app["note"])
                 st.link_button("起動", app["url"], type="primary")
