@@ -19,7 +19,7 @@ APPS = [
     {
         "name": "DesignDoc-register",
         "name_ja": "設計データ登録ツール（Windowsアプリ）",
-        "description": "設計データや図面管理台帳などの検図・承認のための登録を実施",
+        "description": "検図・承認のための設計データを登録",
         "url": "designdoc-register://",  # Windows のインストーラーが登録する起動用リンク
         "installer": "DesignDoc-register-Setup.exe",  # Windows アプリ。起動できないときの案内に使う
         "placeholder": False,
