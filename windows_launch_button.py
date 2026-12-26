@@ -8,7 +8,7 @@
 """
 import streamlit as st
 
-WAIT_MS = 2000
+WAIT_MS = 5000
 INSTALL_MESSAGE = "Windows PC で {installer} をインストールする必要があります。"
 NOT_LAUNCHED_PREFIX = "起動しない場合は、"
 
