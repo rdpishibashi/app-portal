@@ -1,5 +1,7 @@
 import streamlit as st
 
+from windows_launch_button import windows_launch_button
+
 st.set_page_config(
     page_title="電気設計Tools ポータル",
     layout="wide",
@@ -19,7 +21,7 @@ APPS = [
         "name_ja": "設計データ登録ツール（Windowsアプリ）",
         "description": "設計データや図面管理台帳などの検図・承認のための登録を実施",
         "url": "designdoc-register://",  # Windows のインストーラーが登録する起動用リンク
-        "note": "DesignDoc-register-Setup.exe でインストールした Windows PC で起動できます。",
+        "installer": "DesignDoc-register-Setup.exe",  # Windows アプリ。起動できないときの案内に使う
         "placeholder": False,
     },
     {
@@ -94,6 +96,7 @@ for row in rows:
                 st.write(app["description"])
                 if app["placeholder"]:
                     st.caption("URLは仮のプレースホルダーです（デプロイ後に差し替え）")
-                if "note" in app:
-                    st.caption(app["note"])
-                st.link_button("起動", app["url"], type="primary")
+                if "installer" in app:
+                    windows_launch_button(app["url"], app["installer"], key=f"launch-{app['name']}")
+                else:
+                    st.link_button("起動", app["url"], type="primary")
