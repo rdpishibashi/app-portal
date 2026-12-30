@@ -41,7 +41,7 @@ APPS = [
     {
         "name": "DXF-browser-viewer",
         "name_ja": "DXFファイル表示ツール",
-        "description": "DXFファイルをブラウザーで表示",
+        "description": "DXFファイルをブラウザーで表示とレビュー記録",
         "url": "https://dxf-browser-viewer-jjxbu9ywwbmnn9eajdxmhx.streamlit.app/",
         "placeholder": False,
     },
